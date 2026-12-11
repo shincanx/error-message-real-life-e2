@@ -1,0 +1,4 @@
+Write the funniest single-sentence error message for an everyday human problem,
+with a realistic error code. One sentence, at most 25 words, at most 180 characters.
+Problem, code and punchline must pull together; joke lands on first read, deadpan,
+good-natured. New angle, different from entry 1 (no microwave).
